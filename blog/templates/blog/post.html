@@ -1,0 +1,14 @@
+{% extends 'blog/base.html' %}
+{% load static %}
+{% block content %}
+
+<div class="post">
+    <h1>{{ post.title }}</h1>
+    {% if post.photo %}
+    <img src="{{ post.photo.url }}" class="image" alt="">
+    {% endif %}
+    {{ post.content|safe }}
+</div>
+
+
+{% endblock %}
